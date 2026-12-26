@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @MhaWay
-- 👀 I’m interested in everything about programming and graphic
-- 🌱 I’m currently learning python, Unreal Engine and more
-- 💞️ I’m looking to collaborate on 
-- 📫 How to reach me, go on my site, https://www.ggally.net/
+# Emanuele D'Angelo
 
-<!---
-MhaWay/MhaWay is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Full-stack developer & AI engineer. I build LLM-powered systems — from model training to production services — and automate real workflows for businesses.
+
+- 🧠 **AI/LLM**: model training, RAG pipelines, agent harnesses, real-time speech systems
+- 🛠️ **Stack**: Python · TypeScript · Rust · C#
+- 🏢 Founder of [GG-Ally](https://ggally.net)
+
+*Open to remote / contract work.*
